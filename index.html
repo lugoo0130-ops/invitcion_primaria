@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Graduación - Primaria Santa María Xigui</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Great+Vibes&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --rojo-intenso: #990000;
+            --rojo-profundo: #660000;
+            --capuchino-claro: #f4ece2;
+            --capuchino-medio: #d7c4a3;
+            --oro-viejo: #b08d57;
+            --texto-oscuro: #2c1e14;
+        }
+
+        body {
+            background-color: #e2d1c3;
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .invitacion {
+            background-color: var(--capuchino-claro);
+            max-width: 850px;
+            width: 100%;
+            border: 12px double var(--rojo-intenso);
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 30px 60px rgba(44, 30, 20, 0.2);
+            position: relative;
+            border-radius: 10px;
+        }
+
+        .invitacion::before {
+            content: "";
+            position: absolute;
+            top: 8px; left: 8px; right: 8px; bottom: 8px;
+            border: 2px solid var(--capuchino-medio);
+            pointer-events: none;
+        }
+
+        .header h1 { font-family: 'Great Vibes', cursive; color: var(--rojo-intenso); font-size: clamp(3rem, 8vw, 5rem); margin: 10px 0; }
+        .header h2 { font-family: 'Fredoka One', cursive; color: var(--capuchino-medio); font-size: 1.5rem; text-transform: uppercase; letter-spacing: 4px; margin: 0; }
+        .escuela { font-family: 'Fredoka One', cursive; color: var(--rojo-profundo); font-size: 1.4rem; margin-bottom: 30px; }
+
+        .foto-grupal {
+            width: 100%;
+            height: 350px;
+            background: var(--capuchino-medio);
+            border: 3px solid var(--oro-viejo);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .foto-grupal img { width: 100%; height: 100%; object-fit: cover; }
+
+        .datos-caja {
+            background: linear-gradient(145deg, var(--rojo-intenso), var(--rojo-profundo));
+            color: #fff;
+            padding: 25px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 15px;
+            border: 2px solid var(--oro-viejo);
+        }
+
+        .programa {
+            background: white;
+            border: 1px solid var(--capuchino-medio);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 40px;
+            text-align: left;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+        }
+
+        .programa-titulo {
+            font-family: 'Fredoka One', cursive;
+            color: var(--rojo-intenso);
+            text-align: center;
+            border-bottom: 3px solid var(--capuchino-medio);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .item-p { border-left: 4px solid var(--rojo-intenso); padding-left: 15px; margin-bottom: 10px; font-size: 0.9rem; color: var(--texto-oscuro); line-height: 1.4; }
+
+        .seccion-alumnos { font-family: 'Fredoka One'; color: var(--rojo-profundo); border-bottom: 3px solid var(--oro-viejo); display: inline-block; margin: 20px 0; }
+
+        .tabla-alumnos {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid var(--capuchino-medio);
+        }
+
+        .tabla-alumnos thead { background: var(--rojo-intenso); color: white; }
+        .tabla-alumnos th, .tabla-alumnos td { padding: 12px; text-align: left; border-bottom: 1px solid var(--capuchino-claro); color: var(--texto-oscuro); }
+
+        .foto-mini {
+            width: 55px; height: 55px; border-radius: 50%; border: 2px solid var(--oro-viejo);
+            background: var(--capuchino-claro); display: flex; justify-content: center; align-items: center; overflow: hidden;
+        }
+        .foto-mini img { width: 100%; height: 100%; object-fit: cover; }
+
+        .padrino-honor {
+            background: white;
+            border: 3px solid var(--rojo-intenso);
+            padding: 20px;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 20px;
+            margin: 30px 0;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .esperamos { font-family: 'Great Vibes'; font-size: 4rem; color: var(--rojo-intenso); margin: 20px 0; }
+    </style>
+</head>
+<body>
+
+<div class="invitacion">
+    <div class="header">
+        <h2>Generación 2020 - 2026</h2>
+        <h1>Nuestra Graduación</h1>
+        <div class="escuela">Escuela Primaria Vicente Guerrero</div>
+    </div>
+
+    <div class="foto-grupal">
+        <img src="foto/foto_graduacion.png" alt="Foto de Generación" onerror="this.style.display='none'; this.parentElement.innerHTML='[Espacio para Foto de la Generación]';">
+    </div>
+
+    <div class="datos-caja">
+        <div><strong>📅 FECHA:</strong><br>08 de Julio, 2026</div>
+        <div><strong>⏰ HORA:</strong><br>18:00 PM</div>
+        <div><strong>📍 LUGAR:</strong><br>Primaria Santa María Xigui</div>
+    </div>
+
+    <div class="programa">
+        <h3 class="programa-titulo">Programa del Evento</h3>
+        <div class="item-p">Presentación de la generación 2020-2026</div>
+        <div class="item-p">Presentación del presidium</div>
+        <div class="item-p">Mensaje de la dirección Profa. Maribel Trejo Yudho</div>
+        <div class="item-p">Participación artística 1° y 2°</div>
+        <div class="item-p">Entrega de reconocimientos</div>
+        <div class="item-p">Participación artística 3° y 4°</div>
+        <div class="item-p">Entrega de reconocimientos</div>
+        <div class="item-p">Participación artística 5°</div>
+        <div class="item-p">Mensaje de supervisor de zona escolar</div>
+        <div class="item-p">Entrega de reconocimientos</div>
+        <div class="item-p">Mensaje por alumna (o) de 6°</div>
+        <div class="item-p">Palabras del padrino de generación</div>
+        <div class="item-p">Tradicional vals por alumnos de 6°</div>
+        <div class="item-p">Último pase de lista</div>
+    </div>
+
+    <h3 class="seccion-alumnos">Lista de Graduados</h3>
+
+    <p><strong>GRUPO A</strong></p>
+    <table class="tabla-alumnos">
+        <thead><tr><th>Foto</th><th>Alumno</th><th>Padrino/Madrina</th></tr></thead>
+        <tbody>
+            <tr><td><div class="foto-mini"><img src="yatziri.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Ahuja Domingo Silvia Carolina</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="silvia.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Alvarado Pacual Yatziry</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="yamileth.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Angeles Angeles yamileth</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="edwin.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Guerrero Galvan Edwin Jair</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="erik.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Martinez Garcia Ariadne Monserrat</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="brayan.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Pascual Torres Alexis </strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="alexis.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Ramirez Cruz Erick Noe</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="cristal.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Santiago Fernando Brayan Jossimar</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="monserrat.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Sebastian Margarito Cristal Mayte</strong></td><td>Padrino/Madrina</td></tr>
+        </tbody>
+    </table>
+
+    <p><strong>GRUPO B</strong></p>
+    <table class="tabla-alumnos">
+        <thead><tr><th>Foto</th><th>Alumno</th><th>Padrino/Madrina</th></tr></thead>
+        <tbody>
+            <tr><td><div class="foto-mini"><img src="ithan.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Basilio Sanches Ithan </strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="juan.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Felipe Lopez Juan de Dios</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="zuria.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Francisco Crisostomo Zuria Yaeli</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="fabrisio.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Hernandez Domingo Fabricio</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="melania.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Lemus Gutierrez Yareth Zunely</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="yaret.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Lucario Martin Melania Yuridia </strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="ximena.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Lucario Angeles Ximena</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="alejandro.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Lugo Rojo Alejandro</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="carlos.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Martinez Gonzalez Carlos Israel</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="angel.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Martinez Gutierrez Angel Yair</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="valeria.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Robles Hernandez Valeria</strong></td><td>Padrino/Madrina</td></tr>
+            <tr><td><div class="foto-mini"><img src="vanessa.jpg" onerror="this.parentElement.innerHTML='🎓'"></div></td><td><strong>Sanjuan Angeles Vanessa </strong></td><td>Padrino/Madrina</td></tr>
+        </tbody>
+    </table>
+
+    <div class="padrino-honor">
+        <div class="foto-mini" style="width: 85px; height: 85px; border: 3px solid var(--rojo-intenso);">
+            <img src="foto/padrino_gen.jpeg" alt="Prof. Juan Carlos Pérez Cruz" onerror="this.parentElement.innerHTML='🎓'">
+        </div>
+        <div style="text-align: left;">
+            <small style="color: var(--rojo-intenso); font-weight: bold; text-transform: uppercase;">Padrino de Generación</small><br>
+            <strong style="font-size: 1.2rem; color: var(--texto-oscuro);">Prof. Juan Carlos Pérez Cruz</strong>
+        </div>
+    </div>
+
+    <p class="esperamos">¡Te esperamos!</p>
+</div>
+
+</body>
+</html>
